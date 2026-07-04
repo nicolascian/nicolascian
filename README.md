@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Nico 🧉
 
-<!--
-**nicolascian/nicolascian** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> Lead Software Developer building products that help people learn English.
 
-Here are some ideas to get you started:
+I'm a full-stack developer based in Winnipeg, Canada 🇨🇦, originally from Argentina 🇦🇷.
+I like taking products from idea to production — and sticking around to make sure
+they stay fast, reliable, and genuinely useful.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What I'm working on
+
+- 📱 A student companion mobile app (Flutter)
+- ⚛️ Next.js + Rails applications used by teachers and students every day
+- 📝 AI-assisted learning and automatic assessment tools for language learners
+- ☁️ Cloud architecture and APIs
+
+## ⚡ Fun facts
+
+- 🇦🇷 → 🇨🇦
+- ⚽ Fútbol fan and goalkeeper
+- 🚨 SAR first responder & EMR
+- 📻 Amateur radio enthusiast
+- 💻 Always exploring new technologies.
+
+##
+<div align="center">
+  <a href="https://commit-history.com/nicolascian">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://commit-history.com/embed/nicolascian?theme=dark" />
+      <img alt="nicolascian's commit history" src="https://commit-history.com/embed/nicolascian" />
+    </picture>
+  </a>
+</div>
